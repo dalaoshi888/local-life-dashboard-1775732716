@@ -1,12 +1,12 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.12",
-    "lastTouchedAt": "2026-03-17T14:41:10.150Z"
+    "lastTouchedAt": "2026-03-17T14:51:17.757Z"
   },
   "wizard": {
-    "lastRunAt": "2026-02-05T16:16:05.545Z",
-    "lastRunVersion": "2026.2.1",
-    "lastRunCommand": "onboard",
+    "lastRunAt": "2026-03-17T14:51:17.728Z",
+    "lastRunVersion": "2026.3.12",
+    "lastRunCommand": "doctor",
     "lastRunMode": "local"
   },
   "update": {
@@ -230,12 +230,12 @@
   "channels": {
     "feishu": {
       "allowFrom": [
-        "ou_3c5e66c63549a5dd4f6ed58e91db2cab"
+        "*"
       ],
-      "appId": "cli_a93c24502bf8dcef",
-      "appSecret": "iORm2N2UI6sY4UdR90AqLFCrP3bSzmCV",
+      "appId": "cli_a93c14c8ea78dbca",
+      "appSecret": "mC6JTIJdhwvKvKy5A7nZWgs5d2UDfyZO",
       "connectionMode": "websocket",
-      "dmPolicy": "allowlist",
+      "dmPolicy": "open",
       "domain": "feishu",
       "enabled": true,
       "groupAllowFrom": [],
