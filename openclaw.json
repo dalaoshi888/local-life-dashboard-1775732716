@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.12",
-    "lastTouchedAt": "2026-03-17T14:51:17.757Z"
+    "lastTouchedAt": "2026-03-26T08:01:55.240Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-17T14:51:17.728Z",
@@ -403,14 +403,14 @@
         "source": "npm",
         "spec": "coze-openclaw-plugin",
         "installPath": "/workspace/projects/extensions/coze-openclaw-plugin",
-        "version": "0.1.1",
+        "version": "0.1.15",
         "resolvedName": "coze-openclaw-plugin",
-        "resolvedVersion": "0.1.1",
-        "resolvedSpec": "coze-openclaw-plugin@0.1.1",
-        "integrity": "sha512-7eXudz7Ps8Lce09FpsUiSbFBsfn7p/T2WvKHmisymlf3LP6XW7RRWbWl2F1hfg05b9PPfEwMwO41EDdxYYIgUQ==",
-        "shasum": "9e0a6c2dc0564baba2d5e9e008848e502c2f790a",
-        "resolvedAt": "2026-03-13T14:14:02.620Z",
-        "installedAt": "2026-03-13T14:15:59.304Z"
+        "resolvedVersion": "0.1.15",
+        "resolvedSpec": "coze-openclaw-plugin@0.1.15",
+        "integrity": "sha512-kOXnq3Dt/aZh6GstdBJeDt3FNOWzg7g63IdGGzjuYi+4LSsvgmRBa1PLhbZvnJs851gF3ULltk2Gv+at4gbpjw==",
+        "shasum": "a3f71cc988b173e42bdd98500abfd46389ad23a9",
+        "resolvedAt": "2026-03-26T08:01:39.675Z",
+        "installedAt": "2026-03-26T08:01:55.182Z"
       },
       "openclaw-cozeloop-trace": {
         "source": "npm",
